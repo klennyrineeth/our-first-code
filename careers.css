@@ -1,0 +1,2539 @@
+/* Careers Page Navbar - WHITE BACKGROUND WITH MAIN PAGE FUNCTIONALITY */
+.careers-navbar {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    background-image: none !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1) !important;
+    padding: 0 !important;
+    position: relative !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+    border-bottom: none !important;
+    min-height: 60px !important;
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+    border: none !important;
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    /* REMOVE ALL BLUR AND TRANSPARENCY EFFECTS */
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    filter: none !important;
+    -webkit-filter: none !important;
+}
+
+/* Remove any pseudo-elements that might add blur */
+.careers-navbar::before,
+.careers-navbar::after {
+    display: none !important;
+    content: none !important;
+    background: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+.careers-navbar .container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 0 15px !important;
+    /* ENSURE NO INHERITED BLUR */
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: transparent !important;
+}
+
+/* Remove body padding since navbar is not fixed */
+body {
+    padding-top: 0 !important;
+}
+
+.careers-navbar .navbar-brand {
+    padding: 10px 15px !important;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a2e2e !important;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.careers-navbar .navbar-main-logo {
+    height: 50px !important;
+    width: auto;
+    min-width: 50px !important;
+    max-width: 80px !important;
+    margin-right: 10px;
+    object-fit: contain;
+    object-position: center;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    image-rendering: optimize-quality;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    filter: none !important;
+    -webkit-filter: none !important;
+    content-visibility: visible !important;
+    contain: none !important;
+}
+
+.careers-navbar .nav-link {
+    color: #4a5568 !important;
+    font-weight: 500;
+    padding: 10px 16px !important;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.careers-navbar .nav-link:hover {
+    color: #4ade80 !important;
+}
+
+.careers-navbar .brand-name {
+    color: #2d3748 !important;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.careers-navbar .brand-subtitle {
+    color: #718096 !important;
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1;
+}
+
+/* HAMBURGER MENU - FIXED FOR GLITCH-FREE OPERATION */
+.careers-navbar .navbar-toggler {
+    border: none !important;
+    padding: 4px 8px !important;
+    background: transparent !important;
+    outline: none !important;
+    box-shadow: none !important;
+    position: relative !important;
+    z-index: 1050 !important; /* Ensure it's above other elements */
+}
+
+.careers-navbar .navbar-toggler:focus,
+.careers-navbar .navbar-toggler:active,
+.careers-navbar .navbar-toggler:hover {
+    box-shadow: none !important;
+    outline: none !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+/* Dark hamburger icon for white background */
+.careers-navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 0.85%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+    width: 1.5em !important;
+    height: 1.5em !important;
+    transition: none !important; /* Remove any transitions that might cause glitches */
+}
+
+/* Fix navbar collapse behavior */
+.careers-navbar .navbar-collapse {
+    transition: none !important; /* Remove transitions that might cause glitches */
+}
+
+.careers-navbar .navbar-collapse.collapsing {
+    transition: height 0.35s ease !important; /* Only animate height smoothly */
+}
+
+/* Mobile navbar styling - GLITCH-FREE */
+@media (max-width: 991px) {
+    .careers-navbar .navbar-collapse {
+        text-align: right !important;
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+        background: #ffffff !important; /* Ensure white background on mobile menu */
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+        border-top: 1px solid #e0e0e0 !important; /* Add subtle border */
+        margin-top: 5px !important;
+        border-radius: 0 0 8px 8px !important;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+    }
+    
+    .careers-navbar .navbar-nav {
+        align-items: flex-end !important;
+        background: transparent !important;
+    }
+    
+    .careers-navbar .nav-item {
+        margin-bottom: 5px !important;
+        background: transparent !important;
+    }
+    
+    .careers-navbar .nav-link {
+        padding: 8px 16px !important;
+        background: transparent !important;
+        color: #333 !important;
+        border-radius: 4px !important;
+        transition: background-color 0.2s ease !important;
+    }
+    
+    .careers-navbar .nav-link:hover {
+        background: #f8f9fa !important;
+        color: #4a90e2 !important;
+    }
+    
+    /* Ensure hamburger is always visible on mobile */
+    .careers-navbar .navbar-toggler {
+        display: block !important;
+    }
+}
+
+/* Desktop Navbar */
+@media (min-width: 992px) {
+    .careers-navbar .navbar-collapse {
+        display: flex !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        flex-basis: auto !important;
+        flex-grow: 1 !important;
+        background: transparent !important;
+    }
+    
+    .careers-navbar .navbar-nav {
+        display: flex !important;
+        flex-direction: row !important;
+        margin: 0 auto !important;
+        align-items: center !important;
+        background: transparent !important;
+    }
+    
+    .careers-navbar .nav-item {
+        margin: 0 8px !important;
+        background: transparent !important;
+    }
+    
+    .careers-navbar .nav-link {
+        padding: 8px 16px !important;
+        white-space: nowrap !important;
+        background: transparent !important;
+    }
+    
+    .careers-navbar .navbar-toggler {
+        display: none !important;
+    }
+}
+
+/* Responsive Navbar Dimensions */
+@media (max-width: 768px) {
+    .careers-navbar .navbar-brand {
+        padding: 8px 10px !important;
+    }
+    
+    .careers-navbar .navbar-main-logo {
+        height: 45px !important;
+        max-width: 60px !important;
+    }
+    
+    .careers-navbar .nav-link {
+        padding: 10px 15px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .careers-navbar .navbar-brand {
+        padding: 8px 10px !important;
+    }
+    
+    .careers-navbar .navbar-main-logo {
+        height: 40px !important;
+        max-width: 50px !important;
+    }
+    
+    .careers-navbar .nav-link {
+        padding: 8px 12px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .careers-navbar .navbar-main-logo {
+        height: 35px !important;
+        max-width: 45px !important;
+    }
+}
+
+/* Remove gap between navbar and hero section - ABSOLUTE ZERO GAP */
+.careers-hero {
+    margin-top: 0 !important;
+    padding-top: 0 !important; /* Remove all top padding */
+    border-top: none !important;
+}
+
+/* FORCE ZERO GAP - Pull hero section up to touch navbar */
+@media (min-width: 1px) {
+    .careers-hero {
+        margin-top: -2px !important; /* Pull up by 2px to eliminate any browser gap */
+    }
+}
+
+/* Careers Page Styles - Dark Forest Green Background - NO GAP */
+body {
+    background: #ffffff !important;
+    color: #2d3748 !important;
+    padding-top: 0 !important; /* Remove body padding */
+}
+
+.careers-hero {
+    background: linear-gradient(135deg, #1a2e2e 0%, #2a4444 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center; /* Keep center alignment */
+    justify-content: center; /* Center horizontally too */
+    padding: 60px 0 60px !important; /* EQUAL padding for perfect centering */
+    color: #ffffff;
+    position: relative;
+    margin-top: 0 !important;
+}
+
+.careers-hero .container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: calc(100vh - 120px) !important; /* Account for equal padding */
+}
+
+.careers-hero .row {
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    margin: 0 !important; /* Remove any Bootstrap row margins */
+}
+
+.careers-hero .col-lg-6 {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.careers-content {
+    padding-right: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center content vertically within its container */
+    height: 100%; /* Take full height to enable centering */
+}
+
+/* Mobile responsive spacing fixes */
+@media (max-width: 768px) {
+    .careers-hero {
+        padding: 40px 0 40px !important; /* EQUAL padding on mobile for centering */
+        min-height: 90vh !important; /* Slightly reduce height on mobile */
+        /* MOBILE BACKGROUND IMAGE - BUSY GIRL */
+        background-image: url('busy girl.png') !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
+        position: relative !important;
+    }
+    
+    /* Add overlay for better text readability */
+    .careers-hero::before {
+        content: '' !important;
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        background: rgba(0, 0, 0, 0.4) !important; /* Dark overlay */
+        z-index: 1 !important;
+    }
+    
+    /* Ensure content is above overlay */
+    .careers-hero .container {
+        position: relative !important;
+        z-index: 2 !important;
+    }
+    
+    .careers-content {
+        padding-right: 20px !important; /* Reduce right padding on mobile */
+        text-align: center !important; /* Center text on mobile */
+        /* Glass morphism effect for better readability */
+        background: rgba(255, 255, 255, 0.1) !important;
+        backdrop-filter: blur(10px) !important;
+        -webkit-backdrop-filter: blur(10px) !important;
+        border-radius: 15px !important;
+        padding: 30px 20px !important;
+        border: 1px solid rgba(255, 255, 255, 0.2) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1) !important;
+    }
+    
+    .careers-title {
+        font-size: 2.5rem !important; /* Smaller title on mobile */
+        margin-bottom: 20px !important;
+        color: #ffffff !important; /* White text for contrast */
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5) !important;
+    }
+    
+    .careers-subtitle {
+        margin-bottom: 12px !important;
+        color: #ffffff !important; /* White text for contrast */
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5) !important;
+    }
+    
+    .careers-description {
+        color: #ffffff !important; /* White text for contrast */
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5) !important;
+    }
+    
+    .careers-buttons {
+        justify-content: center !important; /* Center buttons on mobile */
+    }
+    
+    /* Enhanced button styling for mobile background */
+    .careers-buttons .btn {
+        background: rgba(255, 255, 255, 0.9) !important;
+        color: #333 !important;
+        border: 2px solid rgba(255, 255, 255, 0.3) !important;
+        backdrop-filter: blur(5px) !important;
+        -webkit-backdrop-filter: blur(5px) !important;
+    }
+    
+    .careers-buttons .btn:hover {
+        background: rgba(255, 255, 255, 1) !important;
+        transform: translateY(-2px) !important;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2) !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .careers-hero {
+        padding: 30px 0 30px !important; /* EQUAL minimal padding on small mobile */
+    }
+    
+    .careers-title {
+        font-size: 2rem !important; /* Even smaller on very small screens */
+    }
+    
+    .careers-content {
+        text-align: center !important;
+        padding-right: 15px !important;
+    }
+}
+
+.careers-subtitle {
+    color: #4ade80;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 16px;
+    letter-spacing: 0.5px;
+    opacity: 0.9;
+}
+
+.careers-title {
+    font-size: 3.2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    color: #ffffff;
+}
+
+.careers-title .highlight {
+    color: #4ade80;
+}
+
+.careers-description {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 480px;
+}
+
+.careers-buttons {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+}
+
+/* Button Hover Effects - Ensure Main Page Styles Work - IDENTICAL SIZING */
+.btn-primary.btn-contact,
+.btn-outline.btn-vacancies {
+    background-color: #4a90e2 !important;
+    color: #ffffff !important;
+    border: 2px solid #4a90e2 !important;
+    padding: 12px 30px !important;
+    font-weight: bold !important;
+    letter-spacing: 1px !important;
+    border-radius: 0 !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+    /* FORCE IDENTICAL DIMENSIONS */
+    min-width: 140px !important;
+    height: 48px !important;
+    font-size: 14px !important;
+    text-transform: uppercase !important;
+    white-space: nowrap !important;
+}
+
+.btn-primary.btn-contact:hover,
+.btn-outline.btn-vacancies:hover {
+    background-color: #3498db !important;
+    border-color: #3498db !important;
+    transform: translateY(-2px) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2) !important;
+}
+
+.btn-outline.btn-internship {
+    background-color: #4a90e2 !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 12px 30px !important;
+    font-weight: bold !important;
+    letter-spacing: 1px !important;
+    border-radius: 0 !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 14px !important;
+}
+
+.btn-outline.btn-internship:hover {
+    background-color: #3498db !important;
+    color: #ffffff !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Mobile responsive button sizing */
+@media (max-width: 768px) {
+    .btn-primary.btn-contact,
+    .btn-outline.btn-vacancies {
+        min-width: 120px !important;
+        height: 44px !important;
+        font-size: 13px !important;
+        padding: 10px 20px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .careers-buttons {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+    
+    .btn-primary.btn-contact,
+    .btn-outline.btn-vacancies {
+        width: 100% !important;
+        max-width: 200px !important;
+        min-width: auto !important;
+    }
+}
+
+/* Removed conflicting button styles - using main page button classes instead */
+
+.hot-vacancies {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.hot-vacancies strong {
+    color: #4ade80;
+    font-weight: 600;
+}
+
+/* Image Grid */
+.careers-images {
+    position: relative;
+    height: 500px;
+}
+
+.image-grid {
+    position: relative;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+}
+
+.image-large {
+    grid-row: 1 / 3;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    /* Enhanced image container */
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+    will-change: transform;
+}
+
+.image-item.small {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    /* Enhanced image container */
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+    will-change: transform;
+}
+
+.careers-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    /* Enhanced image quality and rendering */
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    image-rendering: optimize-quality;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+    /* Better image smoothing */
+    -ms-interpolation-mode: bicubic;
+    image-rendering: auto;
+}
+
+.image-item:hover .careers-img {
+    transform: scale(1.05);
+}
+
+/* About Section - Exact Match */
+.careers-about {
+    padding: 80px 0;
+    background: #f7fafc !important;
+}
+
+.perks-subtitle {
+    color: #718096;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.careers-about h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.careers-about .lead {
+    font-size: 16px;
+    color: #4a5568;
+    margin-bottom: 48px;
+    line-height: 1.5;
+}
+
+.benefit-card {
+    background: #ffffff;
+    padding: 32px 24px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+    height: 100%;
+    border: 1px solid #e2e8f0;
+}
+
+.benefit-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.benefit-icon {
+    width: 64px;
+    height: 64px;
+    background: #edf2f7;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.benefit-icon i {
+    font-size: 24px;
+    color: #4a5568;
+}
+
+.benefit-card h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 12px;
+}
+
+.benefit-card p {
+    color: #718096;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+/* Job Categories Section - Exact Match */
+.careers-categories {
+    padding: 80px 0;
+    background: #ffffff !important;
+}
+
+.categories-subtitle {
+    color: #718096;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.careers-categories h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 16px;
+}
+
+.categories-header {
+    display: block;
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.categories-description {
+    color: #4a5568;
+    font-size: 16px;
+    margin: 0;
+}
+
+.all-vacancies-link {
+    color: #4a5568;
+    text-decoration: underline;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.2s ease;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.all-vacancies-link:hover {
+    color: #2d3748;
+    text-decoration: underline;
+}
+
+.category-card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: left;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    border: 1px solid #e2e8f0;
+}
+
+.category-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.category-icon {
+    width: 48px;
+    height: 48px;
+    background: #edf2f7;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.category-icon i {
+    font-size: 20px;
+    color: #4a5568;
+}
+
+.vacancy-count {
+    color: #718096;
+    font-size: 12px;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.category-card h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 12px;
+}
+
+.category-description {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 16px;
+}
+
+.category-link {
+    color: #4a5568;
+    text-decoration: underline;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.category-link:hover {
+    color: #2d3748;
+}
+
+/* Company Culture Section */
+.careers-culture {
+    padding: 100px 0;
+    background: #ffffff !important;
+}
+
+.culture-image {
+    position: relative;
+}
+
+.culture-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.culture-content {
+    padding-left: 40px;
+}
+
+.culture-subtitle {
+    color: #4a90e2;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.careers-culture h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.culture-description {
+    color: #4a90e2;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.culture-intro {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.culture-points {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.culture-point {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.culture-icon {
+    width: 50px;
+    height: 50px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 2px solid #e0e0e0;
+}
+
+.culture-icon i {
+    font-size: 20px;
+    color: #4a90e2;
+}
+
+.culture-text h5 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.culture-text p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Hot Vacancies Section - Exact Match */
+.hot-vacancies-section {
+    padding: 80px 0;
+    background: #f7fafc !important;
+}
+
+.hot-vacancies-subtitle {
+    color: #718096;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hot-vacancies-section h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 16px;
+}
+
+.hot-vacancies-description {
+    color: #4a5568;
+    font-size: 16px;
+    margin: 0;
+}
+
+.contact-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #f0f0f0;
+    margin-top: 20px;
+    margin-bottom: 15px; /* Reduced from 50px to 15px */
+}
+
+.contact-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #4ade80;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px; /* Keep original padding for larger logo */
+}
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    /* Enhanced image quality and rendering */
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    image-rendering: optimize-quality;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    /* Force proper loading */
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.contact-info h5 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 8px;
+}
+
+.contact-info p {
+    color: #6c757d;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.contact-info strong {
+    color: #2d3748;
+    font-weight: 600;
+}
+
+.hot-vacancy-card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+    height: 100%;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 30px; /* Add spacing between cards */
+}
+
+.hot-vacancy-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.vacancy-category {
+    color: #718096;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.vacancy-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 20px;
+}
+
+.vacancy-details {
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.detail-label {
+    color: #718096;
+    font-size: 14px;
+}
+
+.detail-value {
+    color: #2d3748;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.vacancy-requirements {
+    margin-bottom: 20px;
+}
+
+.requirement-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.requirement-item i {
+    color: #68d391;
+    font-size: 12px;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.requirement-item span {
+    color: #4a5568;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.about-vacancy-link {
+    color: #4a5568;
+    text-decoration: underline;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.about-vacancy-link:hover {
+    color: #2d3748;
+}
+
+/* Become Part of Team Section */
+.become-team-section {
+    padding: 100px 0;
+    background: #ffffff !important;
+}
+
+.become-team-section .row {
+    align-items: stretch !important; /* Make both columns equal height */
+}
+
+.become-team-section .col-lg-6 {
+    display: flex !important;
+    align-items: center !important;
+}
+
+.become-team-content {
+    padding-right: 40px;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+}
+
+.become-team-subtitle {
+    color: #4a90e2;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.become-team-section h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.become-team-description {
+    color: #4a90e2;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.become-team-intro {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.team-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.accordion-item-team {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* OLD ACCORDION CSS REMOVED TO PREVENT CONFLICTS */
+
+/* REMOVE OLD ACCORDION CSS THAT'S CAUSING CONFLICTS */
+/* .accordion-content-team - REMOVED */
+/* .accordion-item-team - REMOVED */
+/* .accordion-header-team - REMOVED */
+
+.become-team-image {
+    position: relative;
+    width: 100% !important;
+}
+
+.team-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Dream Career Section */
+.dream-career-section {
+    padding: 100px 0;
+    background: #f7fafc !important;
+}
+
+.dream-career-subtitle {
+    color: #4a90e2;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.dream-career-section h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.dream-career-description {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 32px;
+}
+
+.dream-career-buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* DREAM CAREER BUTTONS - IDENTICAL SIZING */
+.dream-career-buttons .btn-primary.btn-contact,
+.dream-career-buttons .btn-outline.btn-internship {
+    background-color: #4a90e2 !important;
+    color: #ffffff !important;
+    border: 2px solid #4a90e2 !important;
+    padding: 12px 30px !important;
+    font-weight: bold !important;
+    letter-spacing: 1px !important;
+    border-radius: 0 !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+    /* FORCE IDENTICAL DIMENSIONS */
+    min-width: 160px !important;
+    height: 48px !important;
+    font-size: 14px !important;
+    text-transform: uppercase !important;
+    white-space: nowrap !important;
+}
+
+.dream-career-buttons .btn-primary.btn-contact:hover,
+.dream-career-buttons .btn-outline.btn-internship:hover {
+    background-color: #3498db !important;
+    border-color: #3498db !important;
+    transform: translateY(-2px) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Removed conflicting dream career button styles - using main page button classes instead */
+
+.dream-career-image {
+    position: relative;
+}
+
+.dream-career-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Section */
+.careers-contact-section {
+    padding: 80px 0;
+    background: #ffffff !important;
+}
+
+.careers-contact-section .section-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.careers-contact-section .section-description {
+    color: #6c757d;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.careers-contact-section .contact-info-box {
+    background: #ffffff;
+    padding: 40px 30px; /* Original desktop size */
+    border-radius: 12px; /* Original radius */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* Original shadow */
+    height: 100%;
+    border: 1px solid #f0f0f0; /* Original border */
+}
+
+.careers-contact-section .contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.careers-contact-section .contact-info-item:last-of-type {
+    border-bottom: none;
+    margin-bottom: 20px;
+}
+
+.careers-contact-section .contact-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.careers-contact-section .contact-icon.location {
+    background: rgba(74, 222, 128, 0.1);
+    color: #4ade80;
+}
+
+.careers-contact-section .contact-icon.email {
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+}
+
+.careers-contact-section .contact-icon.phone {
+    background: rgba(245, 101, 101, 0.1);
+    color: #f56565;
+}
+
+.careers-contact-section .contact-details h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 5px;
+}
+
+.careers-contact-section .contact-details p {
+    color: #6c757d;
+    margin: 0;
+    font-size: 14px;
+}
+
+.careers-contact-section .contact-map {
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.careers-contact-section .contact-form-box {
+    background: #ffffff;
+    padding: 40px 30px; /* Original desktop size */
+    border-radius: 12px; /* Original radius */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* Original shadow */
+    height: 100%;
+    border: 1px solid #f0f0f0; /* Original border */
+}
+
+.careers-contact-section .contact-form-new label {
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.careers-contact-section .contact-form-new .form-control {
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.careers-contact-section .contact-form-new .form-control:focus {
+    border-color: #4ade80;
+    box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.1);
+}
+
+.careers-contact-section .contact-submit-btn {
+    background: #4ade80;
+    color: #ffffff;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.careers-contact-section .contact-submit-btn:hover {
+    background: #38d9a9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(74, 222, 128, 0.3);
+}
+
+/* MOBILE CONTACT BOXES - LARGER ON MOBILE ONLY */
+@media (max-width: 768px) {
+    .careers-contact-section .contact-info-box,
+    .careers-contact-section .contact-form-box {
+        padding: 50px 40px !important; /* LARGER - as requested for mobile/tablet */
+        margin-bottom: 30px !important; /* Increased spacing */
+        margin-left: 10px !important; /* Added side margins */
+        margin-right: 10px !important; /* Added side margins */
+        border-radius: 15px !important; /* Larger radius */
+        box-shadow: 0 5px 20px rgba(74, 144, 226, 0.1) !important; /* Enhanced shadow */
+        border: 2px solid #4a90e2 !important; /* Enhanced border for mobile */
+        min-height: 500px !important; /* Ensure good height */
+    }
+}
+
+@media (max-width: 576px) {
+    .careers-contact-section .contact-info-box,
+    .careers-contact-section .contact-form-box {
+        padding: 50px 40px !important; /* LARGER - as requested for mobile */
+        margin-bottom: 30px !important; /* Increased spacing between boxes */
+        margin-left: 15px !important; /* Added side margins for better spacing */
+        margin-right: 15px !important; /* Added side margins for better spacing */
+        border-radius: 15px !important; /* Larger radius for mobile */
+        box-shadow: 0 5px 20px rgba(74, 144, 226, 0.1) !important; /* Enhanced shadow */
+        border: 2px solid #4a90e2 !important; /* Enhanced border for mobile */
+        min-height: 500px !important; /* Ensure good height */
+    }
+}
+
+/* Mobile responsive dream career button sizing */
+@media (max-width: 768px) {
+    .dream-career-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    
+    .dream-career-buttons .btn-primary.btn-contact,
+    .dream-career-buttons .btn-outline.btn-internship {
+        min-width: 140px !important;
+        height: 44px !important;
+        font-size: 13px !important;
+        padding: 10px 20px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .dream-career-buttons {
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 15px !important;
+    }
+    
+    /* Small mobile dream career button sizing */
+    .dream-career-buttons .btn-primary.btn-contact,
+    .dream-career-buttons .btn-outline.btn-internship {
+        width: 100% !important;
+        max-width: 200px !important;
+        min-width: auto !important;
+    }
+}
+
+/* ULTRA AGGRESSIVE - ELIMINATE BECOME TEAM SECTION GAP ON MOBILE - FINAL FIX */
+@media (max-width: 991px) {
+    /* Force the section to have no internal spacing */
+    .become-team-section {
+        padding: 60px 0 !important; /* Only top/bottom padding */
+    }
+    
+    /* Force row to have no gaps */
+    .become-team-section .row {
+        margin: 0 !important;
+        gap: 0 !important;
+        row-gap: 0 !important;
+        column-gap: 0 !important;
+    }
+    
+    /* Force columns to have no spacing between them */
+    .become-team-section .col-lg-6:first-child {
+        margin: 0 !important;
+        padding: 0 15px !important; /* Only side padding for text readability */
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+    }
+    
+    .become-team-section .col-lg-6:last-child {
+        margin: 0 !important;
+        padding: 0 15px !important;
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+    }
+    
+    /* Force content to have no bottom spacing */
+    .become-team-content {
+        margin: 0 !important;
+        padding: 0 !important;
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+    }
+    
+    /* Force image to have no top spacing */
+    .become-team-image {
+        margin: 0 !important;
+        padding: 0 !important;
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+        margin-bottom: 0 !important;
+    }
+    
+    .team-img {
+        margin: 0 !important;
+        display: block !important;
+    }
+    
+    /* Override any Bootstrap spacing */
+    .become-team-section .container {
+        padding: 0 15px !important;
+    }
+}
+
+/* EVEN MORE AGGRESSIVE FOR SMALLER SCREENS */
+@media (max-width: 768px) {
+    .become-team-section {
+        padding: 40px 0 !important; /* Reduced padding */
+    }
+    
+    /* Force absolute zero spacing */
+    .become-team-section .row {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .become-team-section .row > .col-lg-6 {
+        margin: 0 !important;
+        padding: 0 10px !important; /* Minimal side padding */
+    }
+    
+    .become-team-section .become-team-content {
+        margin: 0 !important;
+        padding: 0 !important;
+        padding-bottom: 0 !important;
+    }
+    
+    .become-team-section .become-team-image {
+        margin: 0 !important;
+        padding: 0 !important;
+        padding-top: 0 !important;
+    }
+    
+    /* Remove any potential spacing from content elements */
+    .become-team-content h2,
+    .become-team-content p,
+    .become-team-content .team-accordion {
+        margin-bottom: 20px !important; /* Controlled spacing */
+    }
+    
+    .become-team-content h2:last-child,
+    .become-team-content p:last-child,
+    .become-team-content .team-accordion:last-child {
+        margin-bottom: 0 !important; /* No bottom margin on last element */
+    }
+}
+
+/* End of careers.css - All sections restored with optimizations */
+/* MISSING SECTIONS - TRUSTED COMPANIES, FINAL CTA, INTERNSHIP */
+
+/* Trusted Companies Section */
+.trusted-companies-section {
+    padding: 80px 0;
+    background: #f7fafc !important;
+}
+
+.trusted-companies-subtitle {
+    color: #718096;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.trusted-companies-section h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.trusted-companies-description {
+    color: #4a5568;
+    font-size: 16px;
+    margin: 0 auto 48px;
+    text-align: center;
+    max-width: 600px;
+}
+
+.company-logo {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 24px;
+}
+
+.company-logo:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.company-logo img {
+    max-width: 100%;
+    max-height: 60px;
+    object-fit: contain;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.company-logo:hover img {
+    filter: grayscale(0%);
+}
+
+/* Final CTA Section */
+.final-cta-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #1a2e2e 0%, #2a4444 100%);
+    color: #ffffff;
+    text-align: center;
+}
+
+.final-cta-subtitle {
+    color: #4ade80;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.final-cta-section h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.final-cta-description {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.final-cta-button {
+    margin-top: 32px;
+}
+
+.final-cta-button .btn {
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 0;
+    transition: all 0.3s ease;
+}
+
+/* Internship Section */
+.internship-section {
+    padding: 80px 0;
+    background: #ffffff !important;
+}
+
+.internship-subtitle {
+    color: #718096;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.internship-section h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.internship-description {
+    color: #4a5568;
+    font-size: 16px;
+    margin: 0 auto 48px;
+    text-align: center;
+    max-width: 600px;
+}
+
+.internship-card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+    height: 100%;
+    border: 1px solid #e2e8f0;
+}
+
+.internship-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.internship-icon {
+    width: 64px;
+    height: 64px;
+    background: #edf2f7;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.internship-icon i {
+    font-size: 24px;
+    color: #4a5568;
+}
+
+.internship-card h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 16px;
+}
+
+.internship-card p {
+    color: #718096;
+    line-height: 1.5;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.internship-duration {
+    color: #4a90e2;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.internship-apply-btn {
+    background: #4ade80;
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.internship-apply-btn:hover {
+    background: #38d9a9;
+    transform: translateY(-2px);
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Mobile responsive for missing sections */
+@media (max-width: 768px) {
+    .trusted-companies-section h2,
+    .final-cta-section h2,
+    .internship-section h2 {
+        font-size: 2rem !important;
+    }
+    
+    .final-cta-section {
+        padding: 60px 0 !important;
+    }
+    
+    .trusted-companies-section,
+    .internship-section {
+        padding: 60px 0 !important;
+    }
+    
+    .company-logo {
+        height: 100px !important;
+        padding: 16px !important;
+    }
+    
+    .company-logo img {
+        max-height: 50px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .final-cta-section h2,
+    .trusted-companies-section h2,
+    .internship-section h2 {
+        font-size: 1.75rem !important;
+    }
+    
+    .company-logo {
+        height: 80px !important;
+        padding: 12px !important;
+    }
+    
+    .company-logo img {
+        max-height: 40px !important;
+    }
+}
+/* MISSING STYLES - COMPREHENSIVE ADDITION */
+
+/* Team Benefits Accordion */
+.team-benefits-accordion {
+    margin-top: 30px;
+}
+
+.team-benefits-accordion .accordion-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.team-benefits-accordion .accordion-item:hover {
+    border-color: #4ade80;
+    box-shadow: 0 2px 8px rgba(74, 222, 128, 0.1);
+}
+
+.team-benefits-accordion .accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    cursor: pointer;
+    background: #f8f9fa;
+    transition: all 0.3s ease;
+}
+
+.team-benefits-accordion .accordion-header:hover {
+    background: #f0f0f0;
+}
+
+.team-benefits-accordion .accordion-header h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin: 0;
+}
+
+.team-benefits-accordion .accordion-icon {
+    font-size: 20px;
+    font-weight: bold;
+    color: #4a90e2;
+    transition: transform 0.3s ease;
+}
+
+/* Disable any CSS-generated icons */
+.team-benefits-accordion .accordion-header::before,
+.team-benefits-accordion .accordion-header::after,
+.team-benefits-accordion .accordion-icon::before,
+.team-benefits-accordion .accordion-icon::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* BRAND NEW ACCORDION - NO CONFLICTS */
+.benefits-accordion-new {
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.benefit-item-new {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.benefit-item-new:last-child {
+    border-bottom: none;
+}
+
+.benefit-header-new {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    cursor: pointer;
+    background: #f8f9fa;
+    transition: background-color 0.3s ease;
+}
+
+.benefit-header-new:hover {
+    background: #f0f0f0;
+}
+
+.benefit-header-new h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin: 0;
+}
+
+.benefit-icon-new {
+    font-size: 20px;
+    font-weight: bold;
+    color: #4a90e2;
+}
+
+.benefit-content-new {
+    padding: 20px 25px;
+    background: #ffffff;
+    border-top: 1px solid #e2e8f0;
+}
+
+.benefit-content-new p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.team-benefits-accordion .accordion-content p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Trusted Companies - Enhanced Styling */
+.trusted-companies-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 48px;
+}
+
+.trusted-companies-content {
+    flex: 1;
+}
+
+.all-cases-link-container {
+    flex-shrink: 0;
+}
+
+.all-cases-link {
+    color: #4a5568;
+    text-decoration: underline;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.all-cases-link:hover {
+    color: #2d3748;
+    text-decoration: underline;
+}
+
+.trusted-companies-grid {
+    margin-top: 48px;
+}
+
+.company-case-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    border: 1px solid #f0f0f0;
+}
+
+.company-case-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.case-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.case-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.company-case-card:hover .case-img {
+    transform: scale(1.05);
+}
+
+.case-info {
+    padding: 24px;
+}
+
+.case-info h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 8px;
+}
+
+.case-category {
+    color: #4a90e2;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.case-description {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.case-link {
+    color: #4a5568;
+    text-decoration: underline;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.case-link:hover {
+    color: #2d3748;
+    text-decoration: underline;
+}
+
+/* Final CTA Section - Enhanced */
+.cta-description {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.benefits-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.benefit-item {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.benefit-item:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Internship Section - Enhanced */
+.internship-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 48px;
+}
+
+.internship-content {
+    flex: 1;
+}
+
+.more-internship-link-container {
+    flex-shrink: 0;
+}
+
+.more-internship-link {
+    color: #4a5568;
+    text-decoration: underline;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.more-internship-link:hover {
+    color: #2d3748;
+    text-decoration: underline;
+}
+
+.internship-grid {
+    margin-top: 48px;
+}
+
+.internship-card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+    height: 100%;
+    border: 1px solid #e2e8f0;
+    position: relative;
+}
+
+.internship-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.internship-info h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 12px;
+}
+
+.internship-description-text {
+    color: #718096;
+    line-height: 1.5;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Footer Styling */
+.outer-web-footer {
+    background: #1a2e2e;
+    color: #ffffff;
+    margin-top: 0;
+}
+
+.footer-top-bar {
+    background: rgba(0, 0, 0, 0.1);
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-top-links {
+    display: flex;
+    gap: 24px;
+}
+
+.footer-top-link {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-top-link:hover {
+    color: #4ade80;
+    text-decoration: none;
+}
+
+.footer-social-section {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.follow-label {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+}
+
+.footer-social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-social-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-social-icon.instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.footer-social-icon.youtube {
+    background: #ff0000;
+}
+
+.footer-social-icon.twitter {
+    background: #1da1f2;
+}
+
+.footer-social-icon.facebook {
+    background: #4267b2;
+}
+
+.footer-social-icon:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.footer-main-content {
+    padding: 60px 0 40px;
+}
+
+.footer-company-section {
+    margin-bottom: 32px;
+}
+
+.footer-company-section .brand-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.footer-company-section .navbar-main-logo {
+    height: 50px;
+    width: auto;
+    margin-right: 12px;
+}
+
+.footer-company-section .brand-text-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-company-section .brand-name {
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.footer-company-section .brand-subtitle {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.footer-company-description {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.footer-contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+}
+
+.footer-contact-item i {
+    color: #4ade80;
+    width: 16px;
+}
+
+.footer-nav-section,
+.footer-info-section {
+    margin-bottom: 32px;
+}
+
+.footer-section-title {
+    color: #ffffff;
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.footer-nav-list,
+.footer-info-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-nav-list li,
+.footer-info-list li {
+    margin-bottom: 12px;
+}
+
+.footer-nav-list a,
+.footer-info-list a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-nav-list a:hover,
+.footer-info-list a:hover {
+    color: #4ade80;
+    text-decoration: none;
+}
+
+/* Mobile responsive for new sections */
+@media (max-width: 768px) {
+    .trusted-companies-header,
+    .internship-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+    
+    .benefits-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .footer-top-bar .container {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+    
+    .footer-top-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .team-benefits-accordion .accordion-header {
+        padding: 15px 20px;
+    }
+    
+    .team-benefits-accordion .accordion-header h4 {
+        font-size: 1rem;
+    }
+    
+    .team-benefits-accordion .accordion-content {
+        padding: 0 20px;
+    }
+    
+    .team-benefits-accordion .accordion-item.active .accordion-content {
+        padding: 15px 20px;
+    }
+}
+
+/* Footer Subscribe Section Styling */
+.footer-subscribe-section {
+    margin-bottom: 32px;
+}
+
+.footer-subscribe-section .footer-section-title {
+    color: #ffffff;
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.subscribe-description {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.footer-subscribe-form {
+    width: 100%;
+}
+
+.subscribe-input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.footer-email-input {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    padding: 12px 16px;
+    color: #ffffff;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.footer-email-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.footer-email-input:focus {
+    outline: none;
+    border-color: #4ade80;
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 0 2px rgba(74, 222, 128, 0.2);
+}
+
+.footer-subscribe-btn {
+    background: #4ade80;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    width: 100%;
+}
+
+.footer-subscribe-btn:hover {
+    background: #38d9a9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(74, 222, 128, 0.3);
+}
+
+.footer-subscribe-btn:active {
+    transform: translateY(0);
+}
+
+/* Desktop layout for subscribe section */
+@media (min-width: 768px) {
+    .subscribe-input-container {
+        flex-direction: row;
+        gap: 8px;
+    }
+    
+    .footer-email-input {
+        flex: 1;
+        min-width: 0;
+    }
+    
+    .footer-subscribe-btn {
+        width: auto;
+        flex-shrink: 0;
+        padding: 12px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-company-section .brand-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-company-section .navbar-main-logo {
+        margin-right: 0;
+        margin-bottom: 12px;
+    }
+    
+    .case-image {
+        height: 160px;
+    }
+    
+    .case-info {
+        padding: 20px;
+    }
+    
+    .footer-subscribe-section {
+        text-align: center;
+    }
+    
+    .subscribe-input-container {
+        gap: 15px;
+    }
+    
+    .footer-email-input,
+    .footer-subscribe-btn {
+        padding: 14px 16px;
+        font-size: 15px;
+    }
+}
+/* Hot Vacancies Section Spacing */
+.hot-vacancies-section .row {
+    margin-bottom: 30px;
+}
+
+.hot-vacancies-section .row:last-child {
+    margin-bottom: 0;
+}
+
+/* Reduced spacing after contact card in hot vacancies */
+.hot-vacancies-section .contact-card {
+    margin-bottom: 20px; /* Reduced from 60px to 20px */
+}
+/* DEBUG: Visual indicator when accordion is active */
+.team-benefits-accordion .accordion-item.active {
+    border-left: 4px solid #4ade80 !important;
+    background-color: #f0f9ff !important;
+}
+
+.team-benefits-accordion .accordion-item.active .accordion-header {
+    background-color: #e0f2fe !important;
+}
+
+/* DEBUG: Make content very visible when active */
+.team-benefits-accordion .accordion-item.active .accordion-content p {
+    color: #000 !important;
+    font-weight: bold !important;
+    background: #fff3cd !important;
+    padding: 10px !important;
+    border: 2px solid #ffc107 !important;
+    margin: 10px 0 !important;
+}
+/* Hide image section on mobile since we're using background */
+@media (max-width: 768px) {
+    .careers-images {
+        display: none !important;
+    }
+    
+    /* Make sure the hero takes full width on mobile */
+    .careers-hero .row {
+        justify-content: center !important;
+    }
+    
+    .careers-hero .col-lg-6 {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+    }
+}

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta name="description" content="Apply for Jobs at OurFirstCode - Submit your application for software developer positions in Bangalore, India. Upload resume and apply now!">
+    <meta name="keywords" content="OurFirstCode job application, apply software developer jobs, submit resume, career application form, job application Bangalore">
+    <meta name="author" content="OurFirstCode">
+    <meta name="robots" content="index, follow">
+    
+    <title>Apply for Job - OurFirstCode | Submit Your Application</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico?v=2.0">
+    <link rel="icon" type="image/png" href="favicon_white-removebg-preview.png?v=2.0">
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=2.0">
+    <link rel="shortcut icon" type="image/png" href="favicon_white-removebg-preview.png?v=2.0">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=4.0">
+    <link rel="stylesheet" href="careers.css?v=6.0&t=20251229&mobile=fix">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light careers-navbar bg-white">
+        <div class="container">
+            <!-- Logo on the left -->
+            <a class="navbar-brand" href="index.html">
+                <div class="brand-container">
+                    <img src="favicon_white-removebg-preview.png?hostinger=true&v=8.0&t=20251226" 
+                         onerror="console.log('❌ Apply page logo failed on Hostinger, trying alternatives...'); 
+                                  var alternatives = ['favicon_white-removebg-preview.png', 'favicon white.png', 'favicon.png']; 
+                                  var currentIndex = 0; 
+                                  var tryNext = () => { 
+                                      if (currentIndex < alternatives.length) { 
+                                          this.src = alternatives[currentIndex] + '?fallback=' + Date.now(); 
+                                          currentIndex++; 
+                                      } 
+                                  }; 
+                                  tryNext();" 
+                         alt="OurFirstCode Logo" 
+                         class="navbar-main-logo"
+                         loading="eager"
+                         decoding="sync"
+                         style="display: block !important; visibility: visible !important; opacity: 1 !important; max-width: 80px !important; height: 50px !important; object-fit: contain !important;">
+                    <div class="brand-text-container">
+                        <div class="brand-name">OurFirstCode</div>
+                        <div class="brand-subtitle">Innovate. Achieve.</div>
+                    </div>
+                </div>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="careers.html">Careers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Application Form Section -->
+    <section class="application-form-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="application-header text-center mb-5">
+                        <h1 class="application-title">Apply for Position</h1>
+                        <p class="application-subtitle" id="jobTitle">Please fill out the form below to apply</p>
+                        <div class="application-divider"></div>
+                    </div>
+
+                    <div class="application-form-card">
+                        <form id="applicationForm" enctype="multipart/form-data">
+                            <!-- Job Information -->
+                            <div class="form-section">
+                                <h4 class="section-title">
+                                    <i class="fas fa-briefcase"></i>
+                                    Position Information
+                                </h4>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="position" class="form-label">Position Applied For *</label>
+                                        <select class="form-select" id="position" name="position" required>
+                                            <option value="">Select Position</option>
+                                            <option value="Art Director">Art Director</option>
+                                            <option value="Software Engineer">Software Engineer</option>
+                                            <option value="UI/UX Designer">UI/UX Designer</option>
+                                            <option value="Full Stack Developer">Full Stack Developer</option>
+                                            <option value="Data Analyst">Data Analyst</option>
+                                            <option value="AI/ML Engineer">AI/ML Engineer</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="expectedSalary" class="form-label">Expected Salary</label>
+                                        <select class="form-select" id="expectedSalary" name="expectedSalary">
+                                            <option value="">Select Range</option>
+                                            <option value="3-4 LPA">3-4 LPA</option>
+                                            <option value="4-5 LPA">4-5 LPA</option>
+                                            <option value="5-6 LPA">5-6 LPA</option>
+                                            <option value="6+ LPA">6+ LPA</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Personal Information -->
+                            <div class="form-section">
+                                <h4 class="section-title">
+                                    <i class="fas fa-user"></i>
+                                    Personal Information
+                                </h4>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="firstName" class="form-label">First Name *</label>
+                                        <input type="text" class="form-control" id="firstName" name="firstName" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="lastName" class="form-label">Last Name *</label>
+                                        <input type="text" class="form-control" id="lastName" name="lastName" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="email" class="form-label">Email Address *</label>
+                                        <input type="email" class="form-control" id="email" name="email" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="phone" class="form-label">Phone Number *</label>
+                                        <input type="tel" class="form-control" id="phone" name="phone" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="city" class="form-label">City *</label>
+                                        <input type="text" class="form-control" id="city" name="city" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="experience" class="form-label">Years of Experience *</label>
+                                        <select class="form-select" id="experience" name="experience" required>
+                                            <option value="">Select Experience</option>
+                                            <option value="0-1 years">0-1 years</option>
+                                            <option value="1-2 years">1-2 years</option>
+                                            <option value="2-3 years">2-3 years</option>
+                                            <option value="3+ years">3+ years</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Professional Information -->
+                            <div class="form-section">
+                                <h4 class="section-title">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    Professional Information
+                                </h4>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="education" class="form-label">Highest Education *</label>
+                                        <select class="form-select" id="education" name="education" required>
+                                            <option value="">Select Education</option>
+                                            <option value="Bachelor's Degree">Bachelor's Degree</option>
+                                            <option value="Master's Degree">Master's Degree</option>
+                                            <option value="Diploma">Diploma</option>
+                                            <option value="PhD">PhD</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="currentCompany" class="form-label">Current Company</label>
+                                        <input type="text" class="form-control" id="currentCompany" name="currentCompany" placeholder="Enter current company (if any)">
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="skills" class="form-label">Key Skills *</label>
+                                    <textarea class="form-control" id="skills" name="skills" rows="3" placeholder="List your key technical skills (e.g., JavaScript, React, Node.js, Python, etc.)" required></textarea>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="portfolio" class="form-label">Portfolio/LinkedIn URL</label>
+                                    <input type="url" class="form-control" id="portfolio" name="portfolio" placeholder="https://linkedin.com/in/yourprofile or portfolio link">
+                                </div>
+                            </div>
+
+                            <!-- Resume Upload -->
+                            <div class="form-section">
+                                <h4 class="section-title">
+                                    <i class="fas fa-file-upload"></i>
+                                    Resume & Documents
+                                </h4>
+                                
+                                <div class="mb-3">
+                                    <label for="resume" class="form-label">Upload Resume *</label>
+                                    <input type="file" class="form-control" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                                    <div class="form-text">Accepted formats: PDF, DOC, DOCX (Max size: 5MB)</div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="coverLetter" class="form-label">Cover Letter</label>
+                                    <textarea class="form-control" id="coverLetter" name="coverLetter" rows="4" placeholder="Tell us why you're interested in this position and what makes you a great fit..."></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Additional Information -->
+                            <div class="form-section">
+                                <h4 class="section-title">
+                                    <i class="fas fa-info-circle"></i>
+                                    Additional Information
+                                </h4>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="availability" class="form-label">Availability to Join *</label>
+                                        <select class="form-select" id="availability" name="availability" required>
+                                            <option value="">Select Availability</option>
+                                            <option value="Immediately">Immediately</option>
+                                            <option value="Within 2 weeks">Within 2 weeks</option>
+                                            <option value="Within 1 month">Within 1 month</option>
+                                            <option value="Within 2 months">Within 2 months</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="workMode" class="form-label">Preferred Work Mode</label>
+                                        <select class="form-select" id="workMode" name="workMode">
+                                            <option value="">Select Preference</option>
+                                            <option value="Office">Office</option>
+                                            <option value="Remote">Remote</option>
+                                            <option value="Hybrid">Hybrid</option>
+                                            <option value="No Preference">No Preference</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="additionalInfo" class="form-label">Additional Information</label>
+                                    <textarea class="form-control" id="additionalInfo" name="additionalInfo" rows="3" placeholder="Any additional information you'd like to share..."></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="form-submit">
+                                <button type="submit" class="btn btn-primary btn-submit">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Submit Application
+                                </button>
+                                <p class="submit-note">
+                                    By submitting this application, you agree to our terms and conditions. 
+                                    We'll review your application and get back to you within 3-5 business days.
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Message -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="successModalLabel">
+                        <i class="fas fa-check-circle"></i>
+                        Application Submitted Successfully!
+                    </h5>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="success-icon mb-3">
+                        <i class="fas fa-check-circle text-success" style="font-size: 4rem;"></i>
+                    </div>
+                    <h4>Thank You for Your Application!</h4>
+                    <p>We have received your application and resume. Our HR team will review your application and get back to you within 3-5 business days.</p>
+                    <p><strong>Application ID:</strong> <span id="applicationId"></span></p>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn btn-success" onclick="if(window.applicationMailto) window.open(window.applicationMailto)">
+                        <i class="fas fa-envelope"></i> Send Application Email
+                    </button>
+                    <a href="careers.html" class="btn btn-primary">Back to Careers</a>
+                    <a href="index.html" class="btn btn-outline-secondary">Go to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Get job title from URL parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        const jobTitle = urlParams.get('job');
+        
+        if (jobTitle) {
+            document.getElementById('jobTitle').textContent = `Apply for ${jobTitle} Position`;
+            document.getElementById('position').value = jobTitle;
+        }
+
+        // Form submission - Temporary client-side version
+        document.getElementById('applicationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitBtn = document.querySelector('.btn-submit');
+            const originalText = submitBtn.innerHTML;
+            
+            // Show loading state
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting...';
+            submitBtn.disabled = true;
+            
+            // Get form data
+            const formData = new FormData(this);
+            const applicationData = {};
+            
+            // Convert FormData to object
+            for (let [key, value] of formData.entries()) {
+                applicationData[key] = value;
+            }
+            
+            // Generate application ID
+            const applicationId = 'APP' + Date.now().toString().slice(-8);
+            
+            // Simulate processing time
+            setTimeout(() => {
+                // Show success modal
+                document.getElementById('applicationId').textContent = applicationId;
+                const successModal = new bootstrap.Modal(document.getElementById('successModal'));
+                successModal.show();
+                
+                // Log application data (in real scenario, this would be sent to server)
+                console.log('Application Data:', {
+                    applicationId: applicationId,
+                    ...applicationData,
+                    timestamp: new Date().toISOString()
+                });
+                
+                // Create mailto link for manual processing
+                const position = applicationData.position || 'Position';
+                const firstName = applicationData.firstName || '';
+                const lastName = applicationData.lastName || '';
+                const email = applicationData.email || '';
+                const phone = applicationData.phone || '';
+                const skills = applicationData.skills || '';
+                
+                const emailSubject = `Job Application - ${position} - ${firstName} ${lastName}`;
+                const emailBody = `
+Application ID: ${applicationId}
+
+Position: ${position}
+Name: ${firstName} ${lastName}
+Email: ${email}
+Phone: ${phone}
+Skills: ${skills}
+
+Please find the complete application details in the console log.
+                `.trim();
+                
+                // Create mailto link (opens default email client)
+                const mailtoLink = `mailto:careers.ourfirstcode@gmail.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
+                
+                // Store the mailto link for the success modal
+                window.applicationMailto = mailtoLink;
+                
+                // Reset form
+                this.reset();
+                
+                // Restore button state
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }, 2000);
+        });
+    </script>
+</body>
+</html>

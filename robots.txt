@@ -1,0 +1,46 @@
+User-agent: *
+Allow: /
+
+# Specific instructions for major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Sitemap location
+Sitemap: https://ourfirstcode.com/sitemap.xml
+
+# Crawl-delay for better server performance
+Crawl-delay: 1
+
+# Allow important pages and assets - LOGO FILES PRIORITY
+Allow: /logo-1200x630.png
+Allow: /favicon_white-removebg-preview.png
+Allow: /favicon.ico
+Allow: /index.html
+Allow: /careers.html
+Allow: /site.webmanifest
+Allow: /browserconfig.xml
+
+# Disallow sensitive files
+Disallow: /admin-contacts.php
+Disallow: /send-email-simple.php
+Disallow: /test-email.php
+Disallow: /check-files.php
+Disallow: /contact-minimal.php
+Disallow: /submissions.json
+Disallow: /contact_log.json
+Disallow: /main-contact-smtp.php
+Disallow: /careers-contact-smtp.php
+
+# Disallow certain file types that don't need indexing
+Disallow: /*.php$
+Disallow: /*.js$
+Disallow: /*.css$

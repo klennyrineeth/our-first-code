@@ -1,0 +1,77 @@
+{
+    "name": "OurFirstCode - Professional Software Development Company",
+    "short_name": "OurFirstCode",
+    "description": "Leading software development company in Bangalore, India. Custom websites, mobile apps, internship training. MSME registered. Innovate. Achieve.",
+    "keywords": "OurFirstCode, software development, web development, mobile apps, internship training, Bangalore, India",
+    "lang": "en-IN",
+    "icons": [
+        {
+            "src": "logo-1200x630.png",
+            "sizes": "1200x630",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "favicon_white-removebg-preview.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "favicon_white-removebg-preview.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "favicon_white-removebg-preview.png",
+            "sizes": "128x128",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "favicon_white-removebg-preview.png",
+            "sizes": "64x64",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "favicon_white-removebg-preview.png",
+            "sizes": "48x48",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "favicon_white-removebg-preview.png",
+            "sizes": "32x32",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "favicon_white-removebg-preview.png",
+            "sizes": "16x16",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ],
+    "theme_color": "#4a90e2",
+    "background_color": "#ffffff",
+    "display": "standalone",
+    "start_url": "/",
+    "scope": "/",
+    "orientation": "portrait-primary",
+    "categories": ["business", "productivity", "technology", "education"],
+    "screenshots": [
+        {
+            "src": "favicon_white-removebg-preview.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "form_factor": "wide"
+        }
+    ],
+    "related_applications": [],
+    "prefer_related_applications": false,
+    "edge_side_panel": {
+        "preferred_width": 400
+    }
+}

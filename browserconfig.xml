@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+    <msapplication>
+        <tile>
+            <square70x70logo src="favicon_white-removebg-preview.png"/>
+            <square150x150logo src="favicon_white-removebg-preview.png"/>
+            <square310x310logo src="favicon_white-removebg-preview.png"/>
+            <wide310x150logo src="favicon_white-removebg-preview.png"/>
+            <TileColor>#4a90e2</TileColor>
+        </tile>
+    </msapplication>
+</browserconfig>
